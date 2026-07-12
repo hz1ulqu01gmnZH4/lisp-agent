@@ -1,0 +1,6 @@
+# runtime-generated, per-environment
+scaffold.scm
+
+# unrelated local data
+pdfs/
+scholar_cache.sqlite
